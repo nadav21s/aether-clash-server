@@ -2,13 +2,13 @@
     "version":  273,
     "apk_server":  true,
     "apk_file":  "AetherClash-v273.apk",
-    "released":  "2026-12-03T19:53:11.8080820Z",
+    "released":  "2026-12-03T20:23:25.0615374Z",
     "patch":  {
-                  "build":  277,
+                  "build":  278,
                   "base":  273,
-                  "url":  "https://github.com/nadav21s/aether-clash-server/raw/main/patch-v277.zip",
-                  "sha256":  "16ccbf087330fac9a9da5123a30df03acaa82f12021ac5dc799974d830c8065e",
-                  "size":  12593075
+                  "url":  "https://github.com/nadav21s/aether-clash-server/raw/main/patch-v278.zip",
+                  "sha256":  "d34f2246273bca59e34c683efd391f9f3d96aeac5b261bdcc1b3042602fc841c",
+                  "size":  13665006
               },
     "apk_url":  "https://stick-funeral-therapy-add.trycloudflare.com/apk"
 }
