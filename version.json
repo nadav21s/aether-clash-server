@@ -1,14 +1,14 @@
 {
-    "version":  273,
-    "apk_server":  true,
-    "apk_file":  "AetherClash-v273.apk",
-    "released":  "2026-12-20T04:47:51.0487001Z",
-    "patch":  {
-                  "build":  280,
-                  "base":  273,
-                  "url":  "https://github.com/nadav21s/aether-clash-server/raw/main/patch-v280.zip",
-                  "sha256":  "6402aa161c63be1a972861c6c0e516ef56969d57840e3ab93ea49d2e08a42c9e",
-                  "size":  20083748
-              },
-    "apk_url":  "https://hotel-via-parameter-grammar.trycloudflare.com/apk"
+    "version": 273,
+    "apk_server": true,
+    "apk_file": "AetherClash-v273.apk",
+    "released": "2026-12-20T04:47:51.0487001Z",
+    "patch": {
+        "build": 280,
+        "base": 273,
+        "url": "https://github.com/nadav21s/aether-clash-server/raw/main/patch-v280.zip",
+        "sha256": "6402aa161c63be1a972861c6c0e516ef56969d57840e3ab93ea49d2e08a42c9e",
+        "size": 20083748
+    },
+    "apk_url": "https://weather-dock-mercy-turtle.trycloudflare.com/apk"
 }
