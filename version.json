@@ -1,14 +1,14 @@
 {
-    "version":  273,
-    "apk_server":  true,
-    "apk_file":  "AetherClash-v273.apk",
-    "released":  "2026-12-20T19:58:12.3569198Z",
-    "patch":  {
-                  "build":  281,
-                  "base":  273,
-                  "url":  "https://github.com/nadav21s/aether-clash-server/raw/main/patch-v281.zip",
-                  "sha256":  "952cc209ad8bbd5e708e3f9c6a5ce527704e308be48015dccf2837dec643bbce",
-                  "size":  21074081
-              },
-    "apk_url":  "https://weather-dock-mercy-turtle.trycloudflare.com/apk"
+    "version": 273,
+    "apk_server": true,
+    "apk_file": "AetherClash-v273.apk",
+    "released": "2026-12-20T19:58:12.3569198Z",
+    "patch": {
+        "build": 281,
+        "base": 273,
+        "url": "https://github.com/nadav21s/aether-clash-server/raw/main/patch-v281.zip",
+        "sha256": "952cc209ad8bbd5e708e3f9c6a5ce527704e308be48015dccf2837dec643bbce",
+        "size": 21074081
+    },
+    "apk_url": "https://modified-chemistry-vector-www.trycloudflare.com/apk"
 }
