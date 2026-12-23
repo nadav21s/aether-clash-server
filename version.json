@@ -2,13 +2,13 @@
     "version":  273,
     "apk_server":  true,
     "apk_file":  "AetherClash-v273.apk",
-    "released":  "2026-12-22T20:55:44.8674435Z",
+    "released":  "2026-12-23T00:04:36.1703027Z",
     "patch":  {
-                  "build":  284,
+                  "build":  285,
                   "base":  273,
-                  "url":  "https://github.com/nadav21s/aether-clash-server/raw/main/patch-v284.zip",
-                  "sha256":  "6723de822f0c9884293251f39d77d361e266e6a651cb2fedc1581a8bb8e38c8e",
-                  "size":  52826279
+                  "url":  "https://github.com/nadav21s/aether-clash-server/raw/main/patch-v285.zip",
+                  "sha256":  "2468976cdec38e77f6e758a7fa52db1b1f8838d7365743ed2c874dc6a487f7a0",
+                  "size":  59679735
               },
     "apk_url":  "https://behaviour-believed-ranking-bali.trycloudflare.com/apk"
 }
