@@ -1,14 +1,14 @@
 {
-    "version":  273,
-    "apk_server":  true,
-    "apk_file":  "AetherClash-v273.apk",
-    "released":  "2026-12-23T00:04:36.1703027Z",
-    "patch":  {
-                  "build":  285,
-                  "base":  273,
-                  "url":  "https://github.com/nadav21s/aether-clash-server/raw/main/patch-v285.zip",
-                  "sha256":  "2468976cdec38e77f6e758a7fa52db1b1f8838d7365743ed2c874dc6a487f7a0",
-                  "size":  59679735
-              },
-    "apk_url":  "https://behaviour-believed-ranking-bali.trycloudflare.com/apk"
+    "version": 273,
+    "apk_server": true,
+    "apk_file": "AetherClash-v273.apk",
+    "released": "2026-12-23T00:04:36.1703027Z",
+    "patch": {
+        "build": 285,
+        "base": 273,
+        "url": "https://github.com/nadav21s/aether-clash-server/raw/main/patch-v285.zip",
+        "sha256": "2468976cdec38e77f6e758a7fa52db1b1f8838d7365743ed2c874dc6a487f7a0",
+        "size": 59679735
+    },
+    "apk_url": "https://creativity-trained-chester-das.trycloudflare.com/apk"
 }
